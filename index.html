@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Héctor González | Portafolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    width:100%;
+    background:#020617;
+    padding:15px;
+    text-align:center;
+    z-index:1000;
+}
+
+nav a{
+    color:#38bdf8;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:white;
+}
+
+/* HEADER */
+header{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding-top:60px;
+}
+
+/* FOTO */
+.profile{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #38bdf8;
+    margin-bottom:20px;
+    box-shadow:0 0 25px rgba(56,189,248,0.5);
+    transition:0.3s;
+}
+
+.profile:hover{
+    transform:scale(1.05);
+}
+
+header h1{
+    font-size:3rem;
+    color:#38bdf8;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+    color:#cbd5e1;
+}
+
+/* BOTONES */
+button, .btn{
+    margin:10px;
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+    text-decoration:none;
+    display:inline-block;
+}
+
+button{
+    background:#38bdf8;
+    color:#0f172a;
+}
+
+button:hover{
+    background:#0ea5e9;
+}
+
+.btn{
+    background:#22c55e;
+    color:#0f172a;
+}
+
+.btn:hover{
+    background:#16a34a;
+}
+
+/* SECCIONES */
+section{
+    padding:80px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#38bdf8;
+}
+
+.about{
+    max-width:800px;
+    margin:auto;
+    text-align:center;
+    color:#cbd5e1;
+}
+
+/* HABILIDADES */
+.skills{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap:20px;
+}
+
+.skill{
+    background:#1e293b;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.skill:hover{
+    transform:translateY(-5px);
+    background:#334155;
+}
+
+/* PROYECTOS */
+.projects{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap:25px;
+}
+
+.project{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.project:hover{
+    transform:scale(1.03);
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    background:#020617;
+    color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#sobre">Sobre mí</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<!-- HEADER -->
+<header id="inicio">
+
+    <img src="foto.jpg" alt="Foto Héctor" class="profile">
+
+    <h1>Héctor González</h1>
+    <p>Ingeniero de Sistemas | Desarrollo Web | Bases de Datos</p>
+    <p>Disponible para oportunidades laborales</p>
+
+    <button onclick="document.getElementById('contacto').scrollIntoView()">
+        Contáctame
+    </button>
+
+    <a href="cv.pdf" download class="btn">
+        Descargar CV
+    </a>
+
+</header>
+
+<!-- SOBRE MI -->
+<section id="sobre">
+    <h2>Sobre mí</h2>
+    <div class="about">
+        <p>
+        Ingeniero de sistemas con experiencia en soporte técnico, administración de software contable,
+        manejo de bases de datos y desarrollo web. Apasionado por la tecnología,
+        la optimización de procesos y el aprendizaje continuo.
+        </p>
+    </div>
+</section>
+
+<!-- HABILIDADES -->
+<section id="habilidades">
+    <h2>Habilidades</h2>
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">SQL</div>
+        <div class="skill">Excel</div>
+        <div class="skill">Redes LAN</div>
+        <div class="skill">TCP/IP</div>
+        <div class="skill">Mantenimiento PC</div>
+    </div>
+</section>
+
+<!-- EXPERIENCIA -->
+<section id="experiencia">
+    <h2>Experiencia</h2>
+    <div class="projects">
+        <div class="project">
+            <h3>Multisuministros Aseo y Cafetería S.A.S.</h3>
+            <p>
+            Administrador del software ContaPyme, gestión de información contable,
+            registro de facturas y generación de informes financieros.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- PROYECTOS -->
+<section id="proyectos">
+    <h2>Proyectos</h2>
+    <div class="projects">
+        <div class="project">
+            <h3>Sistema POS</h3>
+            <p>Sistema de ventas para pequeñas empresas.</p>
+        </div>
+
+        <div class="project">
+            <h3>Base de Datos SQL</h3>
+            <p>Diseño y administración de bases de datos.</p>
+        </div>
+
+        <div class="project">
+            <h3>Página Web</h3>
+            <p>Desarrollo de sitios web con HTML, CSS y JavaScript.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+    <h2>Contacto</h2>
+    <div class="about">
+        <p>📧 gonzalezsalgadohector94@gmail.com</p>
+        <p>📱 311 373 9834</p>
+        <p>📍 Colombia</p>
+        <p>💻 GitHub: github.com/tuusuario</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Héctor González - Portafolio Profesional
+</footer>
+
+</body>
+</html>
